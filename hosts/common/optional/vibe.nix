@@ -20,6 +20,7 @@ in
     claude-code
     opencode-claude-auth
     inputs.codex-nix.packages.${pkgs.system}.default
+    inputs.antigravity-nix.packages.${pkgs.system}.google-antigravity-cli
     rtk
     nodejs_26
     mcp-nixos
